@@ -174,7 +174,8 @@
         >
           <a
             class="icon"
-            th:href="${#strings.replace(snsUrl, '@VALUE', item?.input_value)}"
+            th:with="snsHref = ${#strings.replace(snsUrl, '@VALUE', item?.input_value)}"
+            th:href="${snsHref}"
             target="_blank"
             th:attr="aria-label=${snsAriaLabel}"
           >

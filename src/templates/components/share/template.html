@@ -92,11 +92,12 @@
             target="_blank"
             rel="noopener noreferrer nofollow"
             th:aria-label="#{common.shareModal.share.aria-label(${typeLabel})}"
-            th:href="${#strings.replace(#strings.replace(shareUrl,
-                                                         '@URL',
-                                                         #uris.escapeQueryParam(permalink)),
-                                        '@TITLE',
-                                        #uris.escapeQueryParam(title))}"
+            th:with="resolvedShareUrl = ${#strings.replace(#strings.replace(shareUrl,
+                                                                            '@URL',
+                                                                            #uris.escapeQueryParam(permalink)),
+                                                           '@TITLE',
+                                                           #uris.escapeQueryParam(title))}"
+            th:href="${resolvedShareUrl}"
           >
             <!--/* 自定义图标覆盖 */-->
             <span
@@ -203,11 +204,12 @@
                 target="_blank"
                 rel="noopener noreferrer nofollow"
                 th:aria-label="#{common.shareModal.share.aria-label(${custom_item?.aria_label})}"
-                th:href="${#strings.replace(#strings.replace(custom_item?.url,
-                                                             '@URL',
-                                                             #uris.escapeQueryParam(permalink)),
-                                            '@TITLE',
-                                            #uris.escapeQueryParam(title))}"
+                th:with="resolvedCustomShareUrl = ${#strings.replace(#strings.replace(custom_item?.url,
+                                                                                      '@URL',
+                                                                                      #uris.escapeQueryParam(permalink)),
+                                                                     '@TITLE',
+                                                                     #uris.escapeQueryParam(title))}"
+                th:href="${resolvedCustomShareUrl}"
               >
                 <span
                   class="tw:iconify"

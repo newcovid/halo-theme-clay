@@ -43,10 +43,10 @@
   &::-webkit-scrollbar-thumb {
     background: var(--scrollbar-thumb-color);
     border-radius: var(--clay-radius-md);
+  }
 
-    &:hover {
-      background: var(--scrollbar-thumb-hover-color);
-    }
+  &::-webkit-scrollbar-thumb:hover {
+    background: var(--scrollbar-thumb-hover-color);
   }
 
   /* 滚动条轨道 */

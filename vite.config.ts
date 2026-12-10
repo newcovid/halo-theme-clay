@@ -57,6 +57,7 @@ function getBuildInputs(extraEntries: BuildEntryMap = {}): BuildEntryMap {
     categories: resolve(import.meta.dirname, "src/templates/categories.html"),
     category: resolve(import.meta.dirname, "src/templates/category.html"),
     index: resolve(import.meta.dirname, "src/templates/index.html"),
+    layout: resolve(import.meta.dirname, "src/templates/layout.html"),
     links: resolve(import.meta.dirname, "src/templates/links.html"),
     moment: resolve(import.meta.dirname, "src/templates/moment.html"),
     moments: resolve(import.meta.dirname, "src/templates/moments.html"),

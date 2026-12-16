@@ -63,7 +63,7 @@
     "husky": "^9.1.7",
     "lightningcss": "^1.33.0",
     "markdownlint-cli": "^0.50.0",
-    "oxc-minify": "^0.157.0",
+    "oxc-minify": "^0.162.0",
     "oxfmt": "^0.77.0",
     "oxlint": "^1.92.0",
     "oxlint-tsgolint": "^7.0.2006",
@@ -74,7 +74,7 @@
     "tailwindcss": "^4.3.5",
     "tailwindcss-patch": "^10.0.2",
     "typescript-eslint": "^8.72.1",
-    "vite": "^8.3.6",
+    "vite": "^8.4.2",
     "vite-plugin-compression2": "^2.5.4",
     "vite-plugin-sri3": "^2.0.0"
   },
